@@ -14,7 +14,6 @@ plt.title("ITC Stock Price Trend (Last 6 Months)")
 plt.legend()
 plt.grid()
 plt.show()
- import yfinance as yf
 import time
 
 while True:
@@ -23,8 +22,5 @@ while True:
     print(f"ITC Stock Price: ₹{latest_price:.2f}")
     
     time.sleep(10)  # Refresh price every 10 seconds
-input tax: 30
-x color 02
-train_test_split 879 @ refresh
 
 

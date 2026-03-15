@@ -42,5 +42,3 @@ plt.title("ITC Stock Price Prediction")
 plt.legend()
 plt.grid()
 plt.show()
-plt.tree()
-plt.insert

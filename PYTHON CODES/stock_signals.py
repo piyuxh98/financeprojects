@@ -10,6 +10,10 @@ stocks = ["TCS.NS", "INFY.NS", "ITC.NS", "RELIANCE.NS", "HDFCBANK.NS"]
 def analyze_stock(symbol):
     data = yf.download(symbol, period="3mo", interval="1d")
     
+    if data is None or data.empty:
+        print(f"Failed to fetch data for {symbol}")
+        return
+    
     # Calculate Moving Averages
     data["SMA_20"] = data["Close"].rolling(window=20).mean()
     data["SMA_50"] = data["Close"].rolling(window=50).mean()
